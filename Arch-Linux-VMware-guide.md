@@ -111,7 +111,7 @@ Boot Arch Linux live CD from VMware Workstation 12
 			Commands
 				sudo abs
 				sudo abs linux
-				cp /var/abs/core/linux /path/you/want
+				cp -r /var/abs/core/linux /path/you/want
 				cd /path/you/want
 				mkpkg -od
 		Patch src/linux-*.*/net/mac80211/iface.c

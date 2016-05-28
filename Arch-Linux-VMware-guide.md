@@ -93,7 +93,7 @@ Boot Arch Linux live CD from VMware Workstation 12
 			set show-all-if-ambiguous on
 	Libdrc
 		The pile of packages you need (and some you don't)
-			abs chromaprint crda ffmpeg glew gnome-nettool gtkmm iw linux linux-headers network-manager-applet networkmanager openssh python-pip python-pygame screen wireless-regdb xf86-video-vmware open-vm-tools yasm 
+			abs chromaprint crda ffmpeg glew gnome-nettool gtkmm iw linux linux-headers network-manager-applet networkmanager openssh python-pip python2-pygame screen wireless-regdb xf86-video-vmware open-vm-tools yasm 
 		Get these from AUR
 			python-pyaudio cffi
 		Get libdrc packages

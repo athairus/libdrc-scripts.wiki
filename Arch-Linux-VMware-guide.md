@@ -1,5 +1,7 @@
 This guide is more of an info dump, but it should have most of the info you need to get started with libdrc.
 
+WiFi dongle: amazon.com/Rosewill-Wireless-Adapter-600Mbps-RNX-N600UB/dp/B00MCZ295A
+
 ```
 Boot Arch Linux live CD from VMware Workstation 12
 	Create VM
